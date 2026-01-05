@@ -1,26 +1,36 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Black Jack</title>
-        <link rel="stylesheet" href="blackjack.css">
-        <script src="blackjack.js"></script>
-    </head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Jack</title>
+  <link rel="stylesheet" href="blackjack.css">
+</head>
 
-    <body>
-        <h2>Dealer: <span id="dealer-sum"></span></h2>
-        <div id="dealer-cards">
-            <img id="hidden" src="./cards/BACK.png">
-        </div>
+<body>
+  <canvas id="confetti"></canvas>
 
-        <h2>You: <span id="your-sum"></span></h2>
-        <div id="your-cards"></div>
+  <div class="game-container">
 
-        <br>
-        <button id="hit">Hit</button>
-        <button id="stay">Stay</button>
-        <p id="results"></p>
-        <button onclick="playAgain()">Play Again</button>
-    </body>
+    <h2>Dealer: <span id="dealer-sum"></span></h2>
+    <div id="dealer-cards" class="cards">
+      <img id="hidden" src="./cards/BACK.png">
+    </div>
+
+    <h2>You: <span id="your-sum"></span></h2>
+    <div id="your-cards" class="cards"></div>
+
+    <p id="results" class="result"></p>
+
+    <div class="buttons">
+      <button id="hit" class="hit">Hit</button>
+      <button id="stay" class="stay">Stay</button>
+    </div>
+
+    <button class="play-again" onclick="playAgain()">Play Again</button>
+
+  </div>
+
+  <script src="blackjack.js"></script>
+</body>
 </html>
